@@ -38,7 +38,7 @@
 > <p align="justify">El estilo orientado a servicios tiene varios enfoques:</p>
 
 >> <li align="justify"><strong>De negocio:</strong> Permite a las organizaciones satisfacer los cambios en las necesidades de la empresa, mediante la implementación de servicios web.</li>
->> <li align="justify"><strong>Tecnológico</strong> Aumenta la flexibilidad simplificando a adaptación de los sistemas existentes, mejorando la productividad de procesos y la usabilidad de las aplicaciones.</li>
+>> <li align="justify"><strong>Tecnológico:</strong> Aumenta la flexibilidad simplificando a adaptación de los sistemas existentes, mejorando la productividad de procesos y la usabilidad de las aplicaciones.</li>
 >> <li align="justify"><strong>Organización:</strong> Permite la consistencia en los procesos, ofrece rapidez de adaptación al cambio y mejora la cultura de servicio. </li>
 
 > <p align="justify">La principal ventaja que ofrece, es que su activo principal no son las aplicaciones o sistemas si no los <b>Contratos</b> que expone y es que con una definición correcta de un contrato podríamos incluso cambiar el aplicativo por otro y nadie se diera cuenta.</p>
