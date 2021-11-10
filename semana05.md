@@ -1,6 +1,6 @@
 <h1 align="center">ESTILOS ARQUITECTÓNICOS</h1>
 
-### ¿Qué es un estilo arquitectónico?
+### ¿Qué es un estilo arquitectónico? :bookmark:
 > <p align="justify"> Un estilo arquitectónico expresa un esquema de organización estructural fundamental para los sistemas de software ya que proporciona un conjunto de tipos de elementos predefinidos, especificando sus responsabilidades e incluyendo reglas y pautas para organizar la relación entre ellos.</p>
 
 > <p align="justify">Los estilos se pueden utilizar durante el proceso de definición y diseño como paso previo a la implementación de la arquitectura. </p>
@@ -12,7 +12,7 @@
 
 ***
 
-### Estilo basado en servicios
+### Estilo basado en servicios :bookmark:
 > <p align="justify">El estilo basado en servicios trata de implementar objetivos comunes cuando se reestructuran las arquitecturas monolíticas, ya que permiten la descomposición sin alterar los esquemas de las bases de datos y los puntos de integración existentes. Sigue una estructura distribuida en capas, es decir consta de una interfaz de usuario implementada por separado, servicios generales remotos implementados por separado y una base de datos monolítica.</p>
 
 > <p align="center"><img src="https://i.imgur.com/dniLyqW.png" alt="SBA" height='400'/>
@@ -34,7 +34,7 @@
 
 ***
 
-### Estilo orientado a servicios
+### Estilo orientado a servicios :bookmark:
 > <p align="justify">El estilo orientado a servicios tiene varios enfoques:</p>
 
 >> <li align="justify"><strong>De negocio:</strong> Permite a las organizaciones satisfacer los cambios en las necesidades de la empresa, mediante la implementación de servicios web.</li>
@@ -60,7 +60,7 @@
 
 ***
 
-### Microservicios
+### Microservicios :bookmark:
 > <p align="justify">Es un enfoque para el desarrollo de una aplicación única como un conjunto de pequeños servicios, cada uno ejecutándose en su propio proceso y mecanismos ligeros de comunicación, a menudo un recurso de una interfaz de programación de aplicaciones (API) sobre protocolo de transferencia de hipertexto (HTTP). Estos servicios están construidos  alrededor de las capacidades del negocio y con independencia de despliegue e implementación totalmente automatizada.
 </p>
 
@@ -89,7 +89,8 @@
 
 ***
 
-### Referencias
+### Referencias :books: 
+
 > <li align="justify">J.D. (2009, 9 febrero). Architectural Styles. Shaping Software. <a href="https://shapingsoftware.com/2009/02/09/architectural-styles/">https://shapingsoftware.com/2009/02/09/architectural-styles/</a></li>
 > <li align="justify">城里的月光_欧阳. (2020, 24 noviembre). Service-Based Architecture Style. jianshu. <a href="https://www.jianshu.com/p/0ae3ff1050ea">https://www.jianshu.com/p/0ae3ff1050ea</a></li>
 > <li align="justify">Education I.C. (2021, 12 abril). SOA (Service-Oriented Architecture). IBM. <a href="https://www.ibm.com/cloud/learn/soa">https://www.ibm.com/cloud/learn/soa</a></li>
