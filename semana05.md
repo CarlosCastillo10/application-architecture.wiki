@@ -86,3 +86,11 @@
 >> | Tolerancia a fallos| :star: :star: :star: :star:        |
 >> | Fiabilidad         | :star: :star: :star: :star:        |
 >> | Testabilidad       | :star: :star: :star: :star:        |
+
+***
+
+### Referencias
+> <li align="justify">J.D. (2009, 9 febrero). Architectural Styles. Shaping Software. <a href="https://shapingsoftware.com/2009/02/09/architectural-styles/">https://shapingsoftware.com/2009/02/09/architectural-styles/</a></li>
+> <li align="justify">城里的月光_欧阳. (2020, 24 noviembre). Service-Based Architecture Style. jianshu. <a href="https://www.jianshu.com/p/0ae3ff1050ea">https://www.jianshu.com/p/0ae3ff1050ea</a></li>
+> <li align="justify">Education I.C. (2021, 12 abril). SOA (Service-Oriented Architecture). IBM. <a href="https://www.ibm.com/cloud/learn/soa">https://www.ibm.com/cloud/learn/soa</a></li>
+> <li align="justify">Education I.C. (2021b, junio 23). Microservices. IBM. <a href="https://www.ibm.com/cloud/learn/microservices">https://www.ibm.com/cloud/learn/microservices</a></li>
