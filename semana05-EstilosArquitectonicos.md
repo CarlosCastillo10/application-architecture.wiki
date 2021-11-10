@@ -1,3 +1,5 @@
+<h1 align="center">ESTILOS ARQUITECTÓNICOS</h1>
+
 #### ¿Qué es un estilo arquitectónico?
 > Texto 1
 
